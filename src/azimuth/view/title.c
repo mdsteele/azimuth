@@ -531,7 +531,7 @@ static void draw_about_box(void) {
     glColor3f(0.75, 0.75, 0.75); // light gray
     do_polygon(GL_LINE_LOOP, about_box_polygon);
 
-    az_preferences_t prefs;
+    az_preferences_t prefs = {0};
     az_draw_paragraph(8, AZ_ALIGN_LEFT, 8, 8, 15, -1, &prefs,
                       about_box_paragraph);
     az_draw_string(8, AZ_ALIGN_RIGHT, ABOUT_BOX_WIDTH - 8,
