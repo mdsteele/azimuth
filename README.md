@@ -1,5 +1,7 @@
 # Azimuth
 
+[![Build Status](https://github.com/mdsteele/azimuth/actions/workflows/tests.yml/badge.svg)](https://github.com/mdsteele/azimuth/actions/workflows/tests.yml)
+
 Azimuth is a metroidvania game, with vector graphics.  You can build it from
 source here, or download binaries at https://mdsteele.games/azimuth/download
 
