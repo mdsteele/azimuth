@@ -63,7 +63,7 @@ static int compare_resource_entries(const void *key_ptr,
 }
 
 bool az_system_resource_reader(const char *name, az_reader_t *reader) {
-  struct resource_entry *entry =
+  const struct resource_entry *entry =
     bsearch(name, resource_index, resource_index_size,
             sizeof(struct resource_entry), &compare_resource_entries);
   if (entry == NULL) return false;
