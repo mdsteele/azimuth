@@ -15,7 +15,10 @@ jobs:
     steps:
       - uses: actions/checkout@v3
       - name: Install GL and SDL2
-        run: sudo apt install -y libgl1-mesa-dev libsdl2-dev
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends \
+              libgl1-mesa-dev libsdl2-dev
       - name: Build
         run: make all
       - name: Test
